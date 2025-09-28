@@ -1,0 +1,4 @@
+[console_scripts]
+path_planner = path_planner.path_planner:main
+path_planner_test = path_planner.path_planner_test:main
+

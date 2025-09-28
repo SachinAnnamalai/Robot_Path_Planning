@@ -1,0 +1,113 @@
+[0.605s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build']
+[0.605s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=3, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0x700308f273a0>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x700308f26e90>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x700308f26e90>>)
+[0.917s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.918s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.918s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.918s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.918s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.918s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.918s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/autonomous/path_planner/TheElite_Path_Planner'
+[0.918s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.918s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.918s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.918s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.918s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.918s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.919s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.919s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.919s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.936s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.936s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.936s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.936s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.936s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.936s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.936s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.936s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.936s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.937s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.937s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.937s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.937s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.937s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.937s] Level 1:colcon.colcon_core.package_identification:_identify(path_planner) by extensions ['ignore', 'ignore_ament_install']
+[0.937s] Level 1:colcon.colcon_core.package_identification:_identify(path_planner) by extension 'ignore'
+[0.937s] Level 1:colcon.colcon_core.package_identification:_identify(path_planner) by extension 'ignore_ament_install'
+[0.937s] Level 1:colcon.colcon_core.package_identification:_identify(path_planner) by extensions ['colcon_pkg']
+[0.937s] Level 1:colcon.colcon_core.package_identification:_identify(path_planner) by extension 'colcon_pkg'
+[0.937s] Level 1:colcon.colcon_core.package_identification:_identify(path_planner) by extensions ['colcon_meta']
+[0.937s] Level 1:colcon.colcon_core.package_identification:_identify(path_planner) by extension 'colcon_meta'
+[0.937s] Level 1:colcon.colcon_core.package_identification:_identify(path_planner) by extensions ['ros']
+[0.938s] Level 1:colcon.colcon_core.package_identification:_identify(path_planner) by extension 'ros'
+[0.942s] DEBUG:colcon.colcon_core.package_identification:Package 'path_planner' with type 'ros.ament_python' and name 'path_planner'
+[0.942s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.942s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.942s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.942s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.942s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[1.041s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[1.042s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[1.047s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 1 installed packages in /home/autonomous/path_planner/TheElite_Path_Planner/install
+[1.049s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 326 installed packages in /opt/ros/humble
+[1.064s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[1.143s] Level 5:colcon.colcon_core.verb:set package 'path_planner' build argument 'cmake_args' from command line to 'None'
+[1.143s] Level 5:colcon.colcon_core.verb:set package 'path_planner' build argument 'cmake_target' from command line to 'None'
+[1.143s] Level 5:colcon.colcon_core.verb:set package 'path_planner' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.143s] Level 5:colcon.colcon_core.verb:set package 'path_planner' build argument 'cmake_clean_cache' from command line to 'False'
+[1.143s] Level 5:colcon.colcon_core.verb:set package 'path_planner' build argument 'cmake_clean_first' from command line to 'False'
+[1.143s] Level 5:colcon.colcon_core.verb:set package 'path_planner' build argument 'cmake_force_configure' from command line to 'False'
+[1.143s] Level 5:colcon.colcon_core.verb:set package 'path_planner' build argument 'ament_cmake_args' from command line to 'None'
+[1.143s] Level 5:colcon.colcon_core.verb:set package 'path_planner' build argument 'catkin_cmake_args' from command line to 'None'
+[1.143s] Level 5:colcon.colcon_core.verb:set package 'path_planner' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.143s] DEBUG:colcon.colcon_core.verb:Building package 'path_planner' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/autonomous/path_planner/TheElite_Path_Planner/build/path_planner', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/autonomous/path_planner/TheElite_Path_Planner/install/path_planner', 'merge_install': False, 'path': '/home/autonomous/path_planner/TheElite_Path_Planner/path_planner', 'symlink_install': False, 'test_result_base': None}
+[1.143s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[1.145s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[1.145s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/autonomous/path_planner/TheElite_Path_Planner/path_planner' with build type 'ament_python'
+[1.145s] Level 1:colcon.colcon_core.shell:create_environment_hook('path_planner', 'ament_prefix_path')
+[1.152s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[1.152s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/autonomous/path_planner/TheElite_Path_Planner/install/path_planner/share/path_planner/hook/ament_prefix_path.ps1'
+[1.152s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/autonomous/path_planner/TheElite_Path_Planner/install/path_planner/share/path_planner/hook/ament_prefix_path.dsv'
+[1.153s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/autonomous/path_planner/TheElite_Path_Planner/install/path_planner/share/path_planner/hook/ament_prefix_path.sh'
+[1.154s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.154s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.659s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/autonomous/path_planner/TheElite_Path_Planner/path_planner'
+[1.659s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.659s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[3.141s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/autonomous/path_planner/TheElite_Path_Planner/path_planner': PYTHONPATH=/home/autonomous/path_planner/TheElite_Path_Planner/build/path_planner/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/autonomous/path_planner/TheElite_Path_Planner/install/path_planner/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/path_planner build --build-base /home/autonomous/path_planner/TheElite_Path_Planner/build/path_planner/build install --record /home/autonomous/path_planner/TheElite_Path_Planner/build/path_planner/install.log --single-version-externally-managed install_data
+[3.685s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/autonomous/path_planner/TheElite_Path_Planner/path_planner' returned '0': PYTHONPATH=/home/autonomous/path_planner/TheElite_Path_Planner/build/path_planner/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/autonomous/path_planner/TheElite_Path_Planner/install/path_planner/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/path_planner build --build-base /home/autonomous/path_planner/TheElite_Path_Planner/build/path_planner/build install --record /home/autonomous/path_planner/TheElite_Path_Planner/build/path_planner/install.log --single-version-externally-managed install_data
+[3.698s] Level 1:colcon.colcon_core.environment:checking '/home/autonomous/path_planner/TheElite_Path_Planner/install/path_planner' for CMake module files
+[3.699s] Level 1:colcon.colcon_core.environment:checking '/home/autonomous/path_planner/TheElite_Path_Planner/install/path_planner' for CMake config files
+[3.699s] Level 1:colcon.colcon_core.environment:checking '/home/autonomous/path_planner/TheElite_Path_Planner/install/path_planner/lib'
+[3.700s] Level 1:colcon.colcon_core.environment:checking '/home/autonomous/path_planner/TheElite_Path_Planner/install/path_planner/bin'
+[3.700s] Level 1:colcon.colcon_core.environment:checking '/home/autonomous/path_planner/TheElite_Path_Planner/install/path_planner/lib/pkgconfig/path_planner.pc'
+[3.700s] Level 1:colcon.colcon_core.environment:checking '/home/autonomous/path_planner/TheElite_Path_Planner/install/path_planner/lib/python3.10/site-packages'
+[3.700s] Level 1:colcon.colcon_core.shell:create_environment_hook('path_planner', 'pythonpath')
+[3.700s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/autonomous/path_planner/TheElite_Path_Planner/install/path_planner/share/path_planner/hook/pythonpath.ps1'
+[3.702s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/autonomous/path_planner/TheElite_Path_Planner/install/path_planner/share/path_planner/hook/pythonpath.dsv'
+[3.702s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/autonomous/path_planner/TheElite_Path_Planner/install/path_planner/share/path_planner/hook/pythonpath.sh'
+[3.704s] Level 1:colcon.colcon_core.environment:checking '/home/autonomous/path_planner/TheElite_Path_Planner/install/path_planner/bin'
+[3.704s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(path_planner)
+[3.705s] INFO:colcon.colcon_core.shell:Creating package script '/home/autonomous/path_planner/TheElite_Path_Planner/install/path_planner/share/path_planner/package.ps1'
+[3.803s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/autonomous/path_planner/TheElite_Path_Planner/install/path_planner/share/path_planner/package.dsv'
+[3.994s] INFO:colcon.colcon_core.shell:Creating package script '/home/autonomous/path_planner/TheElite_Path_Planner/install/path_planner/share/path_planner/package.sh'
+[4.003s] INFO:colcon.colcon_core.shell:Creating package script '/home/autonomous/path_planner/TheElite_Path_Planner/install/path_planner/share/path_planner/package.bash'
+[4.010s] INFO:colcon.colcon_core.shell:Creating package script '/home/autonomous/path_planner/TheElite_Path_Planner/install/path_planner/share/path_planner/package.zsh'
+[4.019s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/autonomous/path_planner/TheElite_Path_Planner/install/path_planner/share/colcon-core/packages/path_planner)
+[4.019s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[4.020s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[4.021s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[4.021s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[4.035s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[4.035s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[4.035s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[4.090s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[4.090s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/autonomous/path_planner/TheElite_Path_Planner/install/local_setup.ps1'
+[4.092s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/autonomous/path_planner/TheElite_Path_Planner/install/_local_setup_util_ps1.py'
+[4.095s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/autonomous/path_planner/TheElite_Path_Planner/install/setup.ps1'
+[4.098s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/autonomous/path_planner/TheElite_Path_Planner/install/local_setup.sh'
+[4.102s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/autonomous/path_planner/TheElite_Path_Planner/install/_local_setup_util_sh.py'
+[4.103s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/autonomous/path_planner/TheElite_Path_Planner/install/setup.sh'
+[4.105s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/autonomous/path_planner/TheElite_Path_Planner/install/local_setup.bash'
+[4.107s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/autonomous/path_planner/TheElite_Path_Planner/install/setup.bash'
+[4.109s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/autonomous/path_planner/TheElite_Path_Planner/install/local_setup.zsh'
+[4.111s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/autonomous/path_planner/TheElite_Path_Planner/install/setup.zsh'

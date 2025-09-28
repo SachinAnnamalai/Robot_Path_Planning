@@ -1,0 +1,89 @@
+[0.000000] (-) TimerEvent: {}
+[0.000243] (path_planner) JobQueued: {'identifier': 'path_planner', 'dependencies': OrderedDict()}
+[0.000290] (path_planner) JobStarted: {'identifier': 'path_planner'}
+[0.101292] (-) TimerEvent: {}
+[0.201874] (-) TimerEvent: {}
+[0.303387] (-) TimerEvent: {}
+[0.403894] (-) TimerEvent: {}
+[0.504396] (-) TimerEvent: {}
+[0.604942] (-) TimerEvent: {}
+[0.710316] (-) TimerEvent: {}
+[0.811161] (-) TimerEvent: {}
+[0.929074] (-) TimerEvent: {}
+[1.064793] (-) TimerEvent: {}
+[1.169520] (-) TimerEvent: {}
+[1.274023] (-) TimerEvent: {}
+[1.381009] (-) TimerEvent: {}
+[1.483174] (-) TimerEvent: {}
+[1.584961] (-) TimerEvent: {}
+[1.685587] (-) TimerEvent: {}
+[1.786834] (-) TimerEvent: {}
+[1.894736] (-) TimerEvent: {}
+[2.009173] (-) TimerEvent: {}
+[2.112209] (-) TimerEvent: {}
+[2.222166] (-) TimerEvent: {}
+[2.322775] (-) TimerEvent: {}
+[2.423519] (-) TimerEvent: {}
+[2.537266] (-) TimerEvent: {}
+[2.638388] (-) TimerEvent: {}
+[2.741331] (-) TimerEvent: {}
+[2.841614] (-) TimerEvent: {}
+[2.945628] (-) TimerEvent: {}
+[3.057382] (-) TimerEvent: {}
+[3.159104] (-) TimerEvent: {}
+[3.261616] (-) TimerEvent: {}
+[3.367120] (-) TimerEvent: {}
+[3.480459] (-) TimerEvent: {}
+[3.585191] (-) TimerEvent: {}
+[3.686320] (-) TimerEvent: {}
+[3.787282] (-) TimerEvent: {}
+[3.888101] (-) TimerEvent: {}
+[3.989643] (-) TimerEvent: {}
+[4.091959] (-) TimerEvent: {}
+[4.195980] (-) TimerEvent: {}
+[4.299400] (-) TimerEvent: {}
+[4.401155] (-) TimerEvent: {}
+[4.502532] (-) TimerEvent: {}
+[4.553447] (path_planner) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../build/path_planner', 'build', '--build-base', '/home/autonomous/path_planner/TheElite_Path_Planner/build/path_planner/build', 'install', '--record', '/home/autonomous/path_planner/TheElite_Path_Planner/build/path_planner/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/autonomous/path_planner/TheElite_Path_Planner/path_planner', 'env': {'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'autonomous', 'LC_TIME': 'de_DE.UTF-8', 'XDG_SESSION_TYPE': 'wayland', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib', 'HOME': '/home/autonomous', 'OLDPWD': '/home/autonomous/path_planner', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'LC_MONETARY': 'de_DE.UTF-8', 'SYSTEMD_EXEC_PID': '1447', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'TROS_ROS_DOMAIN_ID': '8', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'ROS_DISTRO': 'humble', 'LOGNAME': 'autonomous', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'autonomous', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/opt/ros/humble/bin:/home/autonomous/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/sachin:@/tmp/.ICE-unix/1411,unix/sachin:/tmp/.ICE-unix/1411', 'XDG_MENU_PREFIX': 'gnome-', 'LC_ADDRESS': 'de_DE.UTF-8', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/f064456f_85d9_4b15_9973_3fe38eaae6d0', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'LC_TELEPHONE': 'de_DE.UTF-8', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.7EI992', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'GNOME_TERMINAL_SERVICE': ':1.92', 'SSH_AGENT_LAUNCHER': 'gnome-keyring', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'ROS_DOMAIN_ID': '8', 'AMENT_PREFIX_PATH': '/opt/ros/humble', 'SHELL': '/bin/bash', 'LC_NAME': 'de_DE.UTF-8', 'QT_ACCESSIBILITY': '1', 'ROS_MASTER_URI': 'http://192.168.178.25:11311', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'LC_MEASUREMENT': 'de_DE.UTF-8', 'LC_IDENTIFICATION': 'de_DE.UTF-8', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/autonomous/path_planner/TheElite_Path_Planner/build/path_planner', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/autonomous/path_planner/TheElite_Path_Planner/build/path_planner/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/autonomous/path_planner/TheElite_Path_Planner/install/path_planner/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'ROS_HOSTNAME': '192.168.178.81', 'LC_NUMERIC': 'de_DE.UTF-8', 'LC_PAPER': 'de_DE.UTF-8', 'COLCON': '1', 'VTE_VERSION': '6800'}, 'shell': False}
+[4.602819] (-) TimerEvent: {}
+[4.703859] (-) TimerEvent: {}
+[4.805012] (-) TimerEvent: {}
+[4.907300] (-) TimerEvent: {}
+[5.007822] (-) TimerEvent: {}
+[5.066264] (path_planner) StdoutLine: {'line': b'running egg_info\n'}
+[5.068961] (path_planner) StdoutLine: {'line': b'writing ../build/path_planner/path_planner.egg-info/PKG-INFO\n'}
+[5.118912] (-) TimerEvent: {}
+[5.220145] (-) TimerEvent: {}
+[5.321200] (-) TimerEvent: {}
+[5.347241] (path_planner) StdoutLine: {'line': b'writing dependency_links to ../build/path_planner/path_planner.egg-info/dependency_links.txt\n'}
+[5.347684] (path_planner) StdoutLine: {'line': b'writing entry points to ../build/path_planner/path_planner.egg-info/entry_points.txt\n'}
+[5.347949] (path_planner) StdoutLine: {'line': b'writing requirements to ../build/path_planner/path_planner.egg-info/requires.txt\n'}
+[5.348239] (path_planner) StdoutLine: {'line': b'writing top-level names to ../build/path_planner/path_planner.egg-info/top_level.txt\n'}
+[5.352726] (path_planner) StdoutLine: {'line': b"reading manifest file '../build/path_planner/path_planner.egg-info/SOURCES.txt'\n"}
+[5.387403] (path_planner) StdoutLine: {'line': b"adding license file 'LICENSE'\n"}
+[5.391400] (path_planner) StdoutLine: {'line': b"writing manifest file '../build/path_planner/path_planner.egg-info/SOURCES.txt'\n"}
+[5.391818] (path_planner) StdoutLine: {'line': b'running build\n'}
+[5.392055] (path_planner) StdoutLine: {'line': b'running build_py\n'}
+[5.422950] (-) TimerEvent: {}
+[5.428301] (path_planner) StdoutLine: {'line': b'running install\n'}
+[5.428603] (path_planner) StdoutLine: {'line': b'running install_lib\n'}
+[5.539306] (-) TimerEvent: {}
+[5.639914] (-) TimerEvent: {}
+[5.643828] (path_planner) StdoutLine: {'line': b'running install_data\n'}
+[5.744577] (-) TimerEvent: {}
+[5.869069] (-) TimerEvent: {}
+[5.981265] (-) TimerEvent: {}
+[6.082541] (-) TimerEvent: {}
+[6.121780] (path_planner) StdoutLine: {'line': b'running install_egg_info\n'}
+[6.139865] (path_planner) StdoutLine: {'line': b"removing '/home/autonomous/path_planner/TheElite_Path_Planner/install/path_planner/lib/python3.10/site-packages/path_planner-0.0.0-py3.10.egg-info' (and everything under it)\n"}
+[6.141194] (path_planner) StdoutLine: {'line': b'Copying ../build/path_planner/path_planner.egg-info to /home/autonomous/path_planner/TheElite_Path_Planner/install/path_planner/lib/python3.10/site-packages/path_planner-0.0.0-py3.10.egg-info\n'}
+[6.161230] (path_planner) StdoutLine: {'line': b'running install_scripts\n'}
+[6.182768] (-) TimerEvent: {}
+[6.218772] (path_planner) StdoutLine: {'line': b'Installing path_planner script to /home/autonomous/path_planner/TheElite_Path_Planner/install/path_planner/lib/path_planner\n'}
+[6.228467] (path_planner) StdoutLine: {'line': b'Installing path_planner_test script to /home/autonomous/path_planner/TheElite_Path_Planner/install/path_planner/lib/path_planner\n'}
+[6.229332] (path_planner) StdoutLine: {'line': b"writing list of installed files to '/home/autonomous/path_planner/TheElite_Path_Planner/build/path_planner/install.log'\n"}
+[6.277684] (path_planner) CommandEnded: {'returncode': 0}
+[6.283153] (-) TimerEvent: {}
+[6.384578] (-) TimerEvent: {}
+[6.442347] (path_planner) JobEnded: {'identifier': 'path_planner', 'rc': 0}
+[6.444782] (-) EventReactorShutdown: {}
